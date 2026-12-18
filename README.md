@@ -18,7 +18,7 @@ Building practical web applications, CRM platforms, and reliable integrations.
 
 ## About
 
-I'm a **Junior Software Developer at Money Krishna Education**, working in software development since **February 2025**. My core focus is full-stack development with **Python and React.js**, supported by hands-on work across CRM platforms, backend services, REST APIs, relational databases, third-party integrations, and application deployment.
+I'm a **Junior Software Developer at Money Krishna Education**, working in software development since **February 2025**. My core focus is full-stack development with **Python and React.js**, supported by practical work across CRM platforms, backend services, REST APIs, relational databases, third-party integrations, and application deployment.
 
 I also have knowledge of **AWS and deployment practices**, and I am interested in building, deploying, and maintaining reliable production applications.
 
@@ -41,9 +41,34 @@ I also have knowledge of **AWS and deployment practices**, and I am interested i
 | Backend | Django, Flask, REST API development |
 | Databases | PostgreSQL, MySQL |
 | Integrations | MetaTrader 5 Manager API, payment gateway APIs, third-party services |
-| Deployment & Infrastructure | Application deployment, Windows VPS hosting, IIS reverse proxy, Waitress, Daphne, Uvicorn, Cloudflare DNS |
+| Deployment & Infrastructure | Windows VPS, IIS reverse proxy, Waitress, Daphne, Uvicorn, Cloudflare DNS |
 | Cloud | AWS knowledge and cloud deployment fundamentals |
 | Tools | Git, GitHub, Visual Studio Code |
+
+---
+
+## Featured Projects
+
+### Trading CRM — Backend
+Django-based backend for trading-business CRM workflows, including JWT authentication, role-based permissions, client and IB account management, and MetaTrader 5 integration.
+
+- **Stack:** Python, Django, REST APIs, PostgreSQL, JWT, MetaTrader 5 integration.
+- **Repository:** [CRM-backend](https://github.com/Twoface002/CRM-backend) *(private repository; access restricted)*
+- **Architecture notes:** [Backend architecture](https://github.com/Twoface002/CRM-backend/blob/main/docs/ARCHITECTURE.md)
+
+### Trading CRM — Client Portal UI
+Browser-based client portal with dashboard, demo-account, deposits/files, investment/MAM, partnership, and chat-assistant page areas.
+
+- **Stack:** HTML, CSS, JavaScript.
+- **Repository:** [CRM-client](https://github.com/Twoface002/CRM-client)
+- **Documentation:** [Client portal README](https://github.com/Twoface002/CRM-client#readme)
+
+### AI-Assisted MT5 Trading System
+A MetaTrader 5 Expert Advisor paired with a local Python signal service. The EA sends market snapshots for analysis; the service returns structured signals. The EA retains responsibility for trade validation and order execution.
+
+- **Stack:** MQL5, Python, FastAPI, Gemini API.
+- **Repository:** [AI-Trading-EA](https://github.com/Twoface002/AI-Trading-EA) *(private repository; access restricted)*
+- **Note:** Strategy settings are experimental and require independent backtesting; no profitability is claimed.
 
 ---
 
@@ -52,59 +77,27 @@ I also have knowledge of **AWS and deployment practices**, and I am interested i
 ### Junior Software Developer — Money Krishna Education
 **February 2025 – Present**
 
-- Develop and maintain full-stack application features using Python and React.js.
+- Develop and maintain full-stack application features using Python and JavaScript.
 - Build backend functionality and REST APIs using Django and Flask.
-- Develop frontend interfaces and application workflows using React.js, JavaScript, HTML, and CSS.
+- Develop frontend interfaces and application workflows using React.js.
 - Work with relational databases, including PostgreSQL and MySQL.
-- Develop CRM functionality for client management, administrative operations, and business workflows.
-- Integrate MetaTrader 5 Manager API functionality for trading-account operations.
-- Work on payment gateway integrations and trading-account pay-in/payout workflows.
-- Contribute to multi-level Introducing Broker (IB) commission management.
-- Work on staff management and attendance-related modules.
+- Contribute to CRM modules and business process automation.
+- Integrate external services, including trading-platform and payment-related APIs.
 - Support application deployment and hosting workflows, including Windows VPS and web-server configuration.
 - Troubleshoot application, API, database, and deployment issues.
 
 ---
 
-## Selected Project Experience
+## Deployment & Cloud Knowledge
 
-### Trading CRM Platform
-A CRM platform designed to support brokerage and trading-business operations.
+Practical deployment and infrastructure exposure includes:
 
-**Key areas of work**
-- Django-based backend services and REST APIs.
-- React-based frontend application workflows.
-- MetaTrader 5 Manager API integration for trading-account management.
-- Client, admin, and manager workflows with role-based access.
-- Introducing Broker (IB) hierarchy and commission management.
-- Payment gateway integration and trading-account pay-in/payout workflows.
-- Staff management and attendance functionality.
-
-**Technology:** Python, Django, React.js, JavaScript, PostgreSQL, REST APIs, MetaTrader 5 integration.
-
-### Application Deployment & Infrastructure
-Practical work supporting application hosting and deployment.
-
-**Areas**
 - Deploying Python web applications to Windows VPS environments.
-- Configuring application servers such as Waitress, Daphne, and Uvicorn.
-- Working with IIS reverse proxy and URL Rewrite configuration.
-- Managing DNS and application routing with Cloudflare.
-- Troubleshooting application availability, ports, proxy, and server issues.
-- Knowledge of AWS and cloud deployment fundamentals.
-
----
-
-## Technical Focus
-
-- Python backend development with Django and Flask
-- React.js frontend development
-- REST API design and third-party integrations
-- PostgreSQL and relational database development
-- CRM, SaaS, and business application development
-- Application deployment, server configuration, and AWS fundamentals
-
-**Preferred work location:** Chennai, Tamil Nadu, India.
+- Configuring IIS reverse proxy and URL Rewrite.
+- Working with Waitress, Daphne, and Uvicorn application servers.
+- Managing DNS and edge configuration with Cloudflare.
+- Troubleshooting ports, proxy routing, application processes, and server availability.
+- AWS and cloud deployment fundamentals.
 
 ---
 
